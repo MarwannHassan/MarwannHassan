@@ -94,6 +94,25 @@ Each of these repositories includes an architecture diagram, step-by-step implem
   </tr>
 </table>
 
+## Featured Azure Projects
+
+The same standard as the AWS repositories: architecture diagram, step-by-step implementation, and validation evidence from the portal.
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/MarwannHassan/azure-sql-migration-dr">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/azure-sql-migration-dr/main/images/banner.png" alt="Azure SQL Database Migration and Disaster Recovery" width="100%">
+      </a>
+      <b><a href="https://github.com/MarwannHassan/azure-sql-migration-dr">Azure SQL Database Migration & Disaster Recovery</a></b><br>
+      Two SQL Server databases moved off a VM into Azure SQL Database with Database Migration Service, then a real cross-region failover and failback using Active Geo-Replication, with row counts and measured replication lag.
+      <br><a href="https://marwannhassan.github.io/azure-sql-migration-dr/">Read the full walkthrough →</a>
+    </td>
+    <td width="50%">
+      <!-- Next Azure project -->
+    </td>
+  </tr>
+</table>
 
 ## Additional AWS Projects & Labs
 
@@ -111,13 +130,11 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 - **Amazon EFS Regional File System** — Creating an encrypted Regional EFS file system, configuring mount targets across Availability Zones, and securing NFS access with security groups.
 - **Amazon S3 File Gateway** — Configuring an AWS Storage Gateway file share backed by S3 and accessing the file share from an EC2 Linux instance.
 
-
 ### Application & Operations Labs
 
 - **AWS Elastic Beanstalk** — Deploying a Flask application in a managed web environment and exploring load balancing and scaling.
 - **AWS Systems Manager** — Managing Linux EC2 instances with Session Manager and Run Command without relying on SSH access.
 - **AWS Amplify** — Connecting a GitHub repository to a static website deployment and validating automatic redeployment after source changes.
-
 
 ## DevOps & Application Projects
 
@@ -140,7 +157,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
   </tr>
 </table>
 
-
 ## Automation Project
 
 <table>
@@ -161,6 +177,7 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 |---|---|
 | Cloud Platforms | Amazon Web Services (AWS), Microsoft Azure |
 | AWS Services | EC2, S3, IAM, VPC, EBS, EFS, ALB, Auto Scaling, Elastic Beanstalk, Systems Manager, Amplify, AWS Backup, Client VPN, DMS, DataSync, Elastic Disaster Recovery, Transit Gateway, Network Firewall, Route 53 |
+| Azure Services | App Service, Azure SQL Database, Database Migration Service, Active Geo-Replication, Virtual Machines, Azure Files |
 | DevOps & CI/CD | Docker, Kubernetes, Jenkins, CI/CD Pipelines |
 | Infrastructure as Code | Terraform, Ansible |
 | Operating Systems | Linux, Red Hat Enterprise Linux 10, Bash, LVM |
@@ -194,7 +211,7 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ## Current Focus
 
 - Advanced AWS networking and centralized traffic inspection.
-- Multi-cloud architecture across AWS and Azure.
+- Multi-cloud architecture across AWS and Azure, including cross-region disaster recovery and managed database migration.
 - Infrastructure as Code and configuration automation.
 - Kubernetes, containerized workloads, and CI/CD.
 - Cloud security, monitoring, migration, and disaster recovery.
@@ -202,6 +219,3 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ---
 
 <p align="center"><b>Build. Automate. Secure. Learn continuously.</b></p>
-
-
-
