@@ -94,26 +94,6 @@ Each of these repositories includes an architecture diagram, step-by-step implem
   </tr>
 </table>
 
-## Featured Azure Projects
-
-The same standard as the AWS repositories: architecture diagram, step-by-step implementation, and validation evidence from the portal.
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/MarwannHassan/azure-sql-migration-dr">
-        <img src="https://raw.githubusercontent.com/MarwannHassan/azure-sql-migration-dr/main/images/banner.png" alt="Azure SQL Database Migration and Disaster Recovery" width="100%">
-      </a>
-      <b><a href="https://github.com/MarwannHassan/azure-sql-migration-dr">Azure SQL Database Migration & Disaster Recovery</a></b><br>
-      Two SQL Server databases moved off a VM into Azure SQL Database with Database Migration Service, then a real cross-region failover and failback using Active Geo-Replication, with row counts and measured replication lag.
-      <br><a href="https://marwannhassan.github.io/azure-sql-migration-dr/">Read the full walkthrough →</a>
-    </td>
-    <td width="50%">
-      <!-- Next Azure project -->
-    </td>
-  </tr>
-</table>
-
 ## Additional AWS Projects & Labs
 
 In addition to the featured repositories above, I have worked on **15+ AWS hands-on scenarios and architecture tasks** through my cloud training and practical lab work. The projects below are the ones not covered by the featured repositories, grouped by area.
@@ -135,6 +115,28 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 - **AWS Elastic Beanstalk** — Deploying a Flask application in a managed web environment and exploring load balancing and scaling.
 - **AWS Systems Manager** — Managing Linux EC2 instances with Session Manager and Run Command without relying on SSH access.
 - **AWS Amplify** — Connecting a GitHub repository to a static website deployment and validating automatic redeployment after source changes.
+
+
+## Featured Azure Projects
+
+The same standard as the AWS repositories: architecture diagram, step-by-step implementation, and validation evidence from the portal.
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/MarwannHassan/azure-sql-migration-dr">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/azure-sql-migration-dr/main/images/banner.png" alt="Azure SQL Database Migration and Disaster Recovery" width="100%">
+      </a>
+      <b><a href="https://github.com/MarwannHassan/azure-sql-migration-dr">Azure SQL Database Migration & Disaster Recovery</a></b><br>
+      Two SQL Server databases moved off a VM into Azure SQL Database with Database Migration Service, then a real cross-region failover and failback using Active Geo-Replication, with row counts and measured replication lag.
+      <br><a href="https://marwannhassan.github.io/azure-sql-migration-dr/">Read the full walkthrough →</a>
+    </td>
+    <td width="50%">
+      <!-- Next Azure project -->
+    </td>
+  </tr>
+</table>
+
 
 ## DevOps & Application Projects
 
