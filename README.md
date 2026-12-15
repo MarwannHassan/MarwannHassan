@@ -132,7 +132,12 @@ The same standard as the AWS repositories: architecture diagram, step-by-step im
       <br><a href="https://marwannhassan.github.io/azure-sql-migration-dr/">Read the full walkthrough →</a>
     </td>
     <td width="50%">
-      <!-- Next Azure project -->
+      <a href="https://github.com/MarwannHassan/Azure-Virtual-Desktop">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/Azure-Virtual-Desktop/main/images/banner.png" alt="Azure Virtual Desktop" width="100%">
+      </a>
+      <b><a href="https://github.com/MarwannHassan/Azure-Virtual-Desktop">Azure Virtual Desktop — Pooled Host Pool & FSLogix</a></b><br>
+      Pooled Azure Virtual Desktop with two Microsoft Entra-joined Windows 11 multi-session hosts, separate Desktop and RemoteApp access, FSLogix profiles on Azure Files, Start VM on Connect, and Log Analytics. Monitoring is Partial and autoscaling remains In test.
+      <br><a href="https://github.com/MarwannHassan/Azure-Virtual-Desktop/blob/main/docs/IMPLEMENTATION.md">Read the implementation guide →</a>
     </td>
   </tr>
 </table>
